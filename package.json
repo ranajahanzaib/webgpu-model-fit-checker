@@ -1,0 +1,31 @@
+{
+  "name": "gpufit",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ranajahanzaib/webgpu-model-fit-checker.git"
+  },
+  "homepage": "https://github.com/ranajahanzaib/webgpu-model-fit-checker#readme",
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @gpufit/web dev",
+    "build": "pnpm --filter @gpufit/web build",
+    "lint": "pnpm -r lint",
+    "format": "prettier --write .",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @gpufit/core test && pnpm --filter @gpufit/report-schema test",
+    "catalog:validate": "pnpm --filter @gpufit/core catalog:validate",
+    "cli": "pnpm --filter @gpufit/cli cli",
+    "deploy": "pnpm --filter @gpufit/web deploy"
+  },
+  "devDependencies": {
+    "prettier": "3.10.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@gpufit/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@gpufit/core": "workspace:*",
+    "@gpufit/browser-probe": "workspace:*",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.89.0",
+    "@gpufit/report-schema": "workspace:*"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "wrangler": "4.171.1",
+    "@webgpu/types": "0.1.74"
+  }
+}

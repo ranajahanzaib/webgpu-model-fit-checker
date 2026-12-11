@@ -1,0 +1,23 @@
+{
+  "name": "@gpufit/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "gpufit": "src/index.ts"
+  },
+  "scripts": {
+    "cli": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gpufit/core": "workspace:*",
+    "@gpufit/report-schema": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "@types/node": "26.6.11"
+  }
+}
