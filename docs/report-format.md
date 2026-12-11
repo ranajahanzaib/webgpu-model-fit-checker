@@ -1,0 +1,3 @@
+# Report format
+
+The downloaded JSON includes schemaVersion, timestamp, local profile (or null), selected model record, benchmark result (or null), user assumptions, weight lower bound and verdict reasons. Reports may contain device/browser characteristics; sharing is a user decision. JSON imports are capped at 1 MB and validated with the Zod schema in `packages/report-schema`. Unknown schema versions and models absent from the current catalog are rejected. Markdown export strips line breaks from untrusted names and reasons. The CLI re-evaluates the saved profile and workload through the shared decision engine.

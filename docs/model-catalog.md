@@ -1,0 +1,3 @@
+# Model catalog
+
+`data/catalog/models.json` is schema version 1 and contains the five requested model families. Each record links to a Hugging Face repository. The SmolLM2 360M Instruct q4f16 ONNX variant is verified from a revision-pinned Hugging Face file response (272,353,302 bytes, revision `fe7c7db4c8921c9e3fa1c65cfd296fb3b1b1a8f9`). Its runtime compatibility remains unverified. A source link alone does not verify other quantization files, licenses, revisions, runtime graphs or download sizes. Unknown fields remain null and unverified. Gemma parameter totals and effective counts are stored separately.

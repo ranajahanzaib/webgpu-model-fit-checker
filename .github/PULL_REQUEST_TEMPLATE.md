@@ -1,10 +1,14 @@
-Fixes #<issue_number_goes_here>
+# Pull request summary
 
-> It's a good idea to open an issue first for discussion.
+Closes #
 
 **Description**
-A brief summary of what this PR does and why.
+A concise summary of the change and its motivation.
 
-- [ ] Tests pass
-- [ ] README updated if needed
-- [ ] No breaking changes (or described below)
+- [ ] Relevant checks pass, or any failures are explained below.
+- [ ] Documentation is updated when behavior or setup changes.
+- [ ] Breaking changes are documented.
+
+## Checks
+
+List the commands run and their results.

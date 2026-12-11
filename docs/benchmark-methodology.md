@@ -1,0 +1,5 @@
+# Benchmark methodology
+
+The quick check is a correctness probe: it dispatches a tiny WGSL compute shader, reads back a single integer and validates its value. The opt-in standard microbenchmark separately performs three warmups and 20 measured iterations for a 65,536-element FP32 WebGPU vector update. Each dispatch is synchronized with `queue.onSubmittedWorkDone`; wall-clock p50 and p90 include dispatch and synchronization overhead. The result buffer is read back and checked for finite, in-range output.
+
+The WebAssembly benchmark compiles a small scalar FP32 loop module, runs three warmups and 20 measured calls (524,288 arithmetic steps per call), and validates the returned value. Both paths are bounded, report stage progress and accept cancellation. GPU queue waits time out after four seconds. No weights are downloaded. Measurements characterize only these tiny kernels; they are not model tokens per second, model compatibility evidence, or a calibrated deployment estimate. Background-tab and device-loss effects are not yet separately reported.

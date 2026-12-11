@@ -1,0 +1,5 @@
+# Recommendation engine
+
+`rankConfigurations` evaluates every supplied model/runtime/variant independently. It records pass, fail or unknown for runtime availability, artifact size, workload download budget, context length, an explicit memory budget, offline needs, and supplied adapter features. A hard failure makes a configuration incompatible and removes its score; unknown inputs reduce confidence and never count as passing. Feasible candidates receive a deterministic score that currently favors WebGPU, known/smaller downloads, and fewer unknown constraints. This default is a baseline policy, not a calibrated performance prediction, and does not claim task quality.
+
+The older `decide` helper remains a conservative single-verdict path for the current overview UI. It requires local profile evidence, rejects only hard contradictions, and keeps server fallback/insufficient-evidence outcomes when model inference has not been measured. Neither helper treats adapter limits or `deviceMemory` as VRAM. Recommendations remain conditional until exact model/runtime validation and architecture-aware memory data are available.
