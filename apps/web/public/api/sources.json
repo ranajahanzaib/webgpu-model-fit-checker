@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-09",
+  "sources": [
+    {"publisher":"W3C","url":"https://www.w3.org/TR/webgpu/","claim":"WebGPU API specification","verificationStatus":"official-documentation"},
+    {"publisher":"MDN","url":"https://developer.mozilla.org/en-US/docs/Web/API/GPUSupportedLimits","claim":"WebGPU supported limit definitions","verificationStatus":"official-documentation"},
+    {"publisher":"Hugging Face","url":"https://huggingface.co/docs/transformers.js/guides/webgpu","claim":"Transformers.js WebGPU setup guidance","verificationStatus":"official-documentation"},
+    {"publisher":"Cloudflare","url":"https://developers.cloudflare.com/workers/static-assets/","claim":"Workers static assets deployment","verificationStatus":"official-documentation"},
+    {"publisher":"ONNX Community","url":"https://huggingface.co/onnx-community/SmolLM2-360M-Instruct-ONNX/resolve/fe7c7db4c8921c9e3fa1c65cfd296fb3b1b1a8f9/onnx/model_q4f16.onnx","claim":"q4f16 ONNX artifact, 272353302 bytes, revision fe7c7db4c8921c9e3fa1c65cfd296fb3b1b1a8f9","verificationStatus":"artifact-metadata"},
+    {"publisher":"Hugging Face","url":"https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct","claim":"SmolLM2-360M-Instruct upstream model license Apache-2.0","verificationStatus":"official-documentation"}
+  ]
+}
