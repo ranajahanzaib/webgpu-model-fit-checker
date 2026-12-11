@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09",
+  "models": [
+    {
+      "id": "google/gemma-4-E2B-it",
+      "name": "Gemma 4 E2B Instruct",
+      "publisher": "Google",
+      "family": "Gemma 4",
+      "parameters": 5100000000,
+      "effectiveParameters": 2300000000,
+      "contextLength": 131072,
+      "license": "Gemma Terms of Use",
+      "artifactRepository": "onnx-community/gemma-4-E2B-it-ONNX",
+      "artifactBytes": null,
+      "quantization": null,
+      "tasks": [
+        "text-generation",
+        "vision",
+        "audio"
+      ],
+      "verified": false,
+      "source": "https://huggingface.co/onnx-community/gemma-4-E2B-it-ONNX",
+      "variants": [],
+      "licenseSource": null
+    },
+    {
+      "id": "google/gemma-4-E4B-it",
+      "name": "Gemma 4 E4B Instruct",
+      "publisher": "Google",
+      "family": "Gemma 4",
+      "parameters": 8000000000,
+      "effectiveParameters": 4500000000,
+      "contextLength": 131072,
+      "license": "Gemma Terms of Use",
+      "artifactRepository": "onnx-community/gemma-4-E4B-it-ONNX",
+      "artifactBytes": null,
+      "quantization": null,
+      "tasks": [
+        "text-generation",
+        "vision",
+        "audio"
+      ],
+      "verified": false,
+      "source": "https://huggingface.co/onnx-community/gemma-4-E4B-it-ONNX",
+      "variants": [],
+      "licenseSource": null
+    },
+    {
+      "id": "Qwen/Qwen3.5-2B",
+      "name": "Qwen3.5 2B",
+      "publisher": "Qwen",
+      "family": "Qwen3.5",
+      "parameters": 2000000000,
+      "effectiveParameters": null,
+      "contextLength": null,
+      "license": null,
+      "artifactRepository": "onnx-community/Qwen3.5-2B-ONNX",
+      "artifactBytes": null,
+      "quantization": null,
+      "tasks": [
+        "text-generation"
+      ],
+      "verified": false,
+      "source": "https://huggingface.co/onnx-community/Qwen3.5-2B-ONNX",
+      "variants": [],
+      "licenseSource": null
+    },
+    {
+      "id": "Qwen/Qwen3.5-4B",
+      "name": "Qwen3.5 4B",
+      "publisher": "Qwen",
+      "family": "Qwen3.5",
+      "parameters": 4000000000,
+      "effectiveParameters": null,
+      "contextLength": null,
+      "license": null,
+      "artifactRepository": "onnx-community/Qwen3.5-4B-ONNX",
+      "artifactBytes": null,
+      "quantization": null,
+      "tasks": [
+        "text-generation"
+      ],
+      "verified": false,
+      "source": "https://huggingface.co/onnx-community/Qwen3.5-4B-ONNX",
+      "variants": [],
+      "licenseSource": null
+    },
+    {
+      "id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "name": "SmolLM2 360M Instruct",
+      "publisher": "Hugging Face",
+      "family": "SmolLM2",
+      "parameters": 360000000,
+      "effectiveParameters": null,
+      "contextLength": null,
+      "license": "apache-2.0",
+      "artifactRepository": "onnx-community/SmolLM2-360M-Instruct-ONNX",
+      "artifactBytes": null,
+      "quantization": null,
+      "tasks": [
+        "text-generation"
+      ],
+      "verified": false,
+      "source": "https://huggingface.co/onnx-community/SmolLM2-360M-Instruct-ONNX",
+      "variants": [
+        {
+          "id": "q4f16",
+          "file": "onnx/model_q4f16.onnx",
+          "quantization": "q4f16",
+          "sizeBytes": 272353302,
+          "revision": "fe7c7db4c8921c9e3fa1c65cfd296fb3b1b1a8f9",
+          "artifactMetadataVerified": true,
+          "runtimeVerified": false,
+          "source": "https://huggingface.co/onnx-community/SmolLM2-360M-Instruct-ONNX/resolve/fe7c7db4c8921c9e3fa1c65cfd296fb3b1b1a8f9/onnx/model_q4f16.onnx"
+        }
+      ],
+      "licenseSource": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct"
+    }
+  ]
+}
